@@ -13,14 +13,14 @@ Sistema-Bancario/
 ├── database/
 │   └── schema.sql                     
 └── docs/
-    ├── guia_instalación.md            
+    ├── guia_instalacion.md            
     ├── manual_usuario.md              
     └── Evidencia_de_las_pruebas.pdf   
 ```
 
 ## Documentación
 
-- [Guía de instalación y ejecución desde cero](docs/guia_instalación.md)
+- [Guía de instalación y ejecución desde cero](docs/guia_instalacion.md)
 - [Manual de usuario](docs/manual_usuario.md)
 - [Evidencia de las pruebas](docs/Evidencia_de_las_pruebas.pdf)
 - [Inicialización de la base de datos](database/schema.sql)
@@ -39,4 +39,4 @@ python sistema_bancario.py
 
 La primera vez, el programa crea automáticamente el archivo `banco.db` con las tablas `cuentas` y `movimientos`. Para reiniciar el sistema desde cero, cierre el programa y borre `banco.db`.
 
-Los pasos detallados, incluida la ejecución en PyCharm, están en la [guía de instalación](docs/guia_instalación.md).
+Los pasos detallados, incluida la ejecución en PyCharm, están en la [guía de instalación](docs/guia_instalacion.md).
