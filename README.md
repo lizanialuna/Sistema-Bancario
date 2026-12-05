@@ -22,7 +22,7 @@ Sistema-Bancario/
 
 - [Guía de instalación y ejecución desde cero](docs/guia_instalacion.md)
 - [Manual de usuario](docs/manual_usuario.md)
-- [Evidencia de las pruebas]((https://github.com/lizanialuna/Sistema-Bancario/blob/main/docs/manual_usuario.md))
+- [Evidencia de las pruebas](https://github.com/lizanialuna/Sistema-Bancario/blob/main/docs/Evidencia_de_las_pruebas.pdf)
 - [Inicialización de la base de datos](database/schema.sql)
 
 
